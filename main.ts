@@ -31,7 +31,7 @@ const NODE_BUDGET_DEEP = 35000000; // node budget for the deep pass (the i004 wi
 const P1_CAP = 10000; // phase-1 solutions tried per depth (shallow pass)
 const P1_CAP_DEEP = 10000; // phase-1 solutions tried per depth (deep pass; must match P1_CAP — i004's winning solution is ranked beyond 5000)
 const P1_MAX_DEPTH = 12; // shallow phase-1 (every cube reaches G1 within 12)
-const P1_MAX_DEPTH_DEEP = 12; // deep phase-1 (13-14) + tiny phase-2 finds the shortest solutions
+const P1_MAX_DEPTH_DEEP = 14; // deep phase-1 (13-14) + tiny phase-2 finds the shortest solutions
 const P2_MAX_DEPTH = 18; // phase 2 never needs more than 18
 
 // ---------------------------------------------------------------------------
